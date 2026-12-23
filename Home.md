@@ -2,8 +2,6 @@ Overpass QL is the query language of the [Overpass API](https://wiki.openstreetm
 
 If you know Overpass QL already, read [Additions and differences](Additions-and-differences). If you are new to it, start with [Your first query](Your-first-query).
 
-> **Note:** version 0.4.0 is not released yet. Syntax marked "since 0.4.0" comes with the next release.
-
 ## Learn
 
 | Page | What it covers |

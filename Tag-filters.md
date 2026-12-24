@@ -87,6 +87,8 @@ The pattern uses POSIX extended regular expression syntax.
 
 `[key~"."]` keeps elements whose value is not empty.
 
+An empty pattern is ignored: `[name~""]` and `[name!~""]` both mean `[name]`. Use `[!name]` for elements without a name.
+
 ### A value in a list
 
 `cuisine=pizza;pasta` holds two values. This query finds `pizza` as a whole entry.

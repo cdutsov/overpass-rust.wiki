@@ -89,9 +89,9 @@ out;
 
 Line breaks and spaces outside quotes do not affect the query. A whole query can fit on one line.
 
-## Overpass Turbo shortcuts
+## Shortcuts in double braces
 
-[Overpass Turbo](https://wiki.openstreetmap.org/wiki/Overpass_turbo/Extended_Overpass_Turbo_Queries) replaces shortcuts in double braces, such as `{{bbox}}`, `{{center}}` and `{{geocodeArea:Vaduz}}`, before sending the query. A server that receives the shortcuts directly returns a parse error. Use **Export → Query** in Overpass Turbo to get the query with the values filled in.
+Some websites and programs that send queries accept shortcuts such as `{{bbox}}`, `{{center}}` and `{{geocodeArea:Vaduz}}`, and replace them before the query runs. They are not part of Overpass QL, and overpass-rust answers them with a parse error. [overpass.ch](https://overpass.ch/docs#places) fills in the ones that start with `geocode`.
 
 ## Files
 

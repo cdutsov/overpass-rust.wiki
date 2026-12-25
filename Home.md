@@ -1,4 +1,4 @@
-Overpass QL is the query language of the [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API) for OpenStreetMap data. This wiki describes the language as implemented by [overpass-rust](https://github.com/cdutsov/overpass-rust), including features shared with Overpass API 0.7.62 and additions in overpass-rust.
+Overpass QL is the query language of the [Overpass API](https://wiki.openstreetmap.org/wiki/Overpass_API) for OpenStreetMap data. These pages describe the language as implemented by [overpass-rust](https://github.com/cdutsov/overpass-rust), including features shared with Overpass API 0.7.62 and additions in overpass-rust.
 
 If you know Overpass QL already, read [Additions and differences](Additions-and-differences). If you are new to it, start with [Your first query](Your-first-query).
 
@@ -11,7 +11,7 @@ If you know Overpass QL already, read [Additions and differences](Additions-and-
 | [Language basics](Language-basics) | Statements, sets, text, numbers, comments |
 | [Examples](Examples) | Queries for common tasks |
 | [Fast queries](Fast-queries) | How to write queries that run faster |
-| [Glossary](Glossary) | Terms used in this wiki |
+| [Glossary](Glossary) | Terms used in these pages |
 
 ## Reference
 

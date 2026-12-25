@@ -40,8 +40,6 @@ out center;
 
 ## Send it
 
-In a browser, [Overpass Turbo](https://overpass-turbo.eu) runs a query and draws the answer on a map. You can enter the address of another server in its settings.
-
 On the command line, send the query as the form field `data`:
 
 ```sh
@@ -64,7 +62,7 @@ for e in answer["elements"]:
     print(e["id"], e["lat"], e["lon"], e.get("tags", {}).get("name"))
 ```
 
-Check for `remark` because a query that runs out of time or memory still returns HTTP status 200. See [HTTP API](HTTP-API#errors-while-the-query-runs).
+Check for `remark` because a query that runs out of time or memory still returns HTTP status 200. See [Errors while the query runs](HTTP-API#errors-while-the-query-runs).
 
 ## Next
 

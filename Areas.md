@@ -38,7 +38,7 @@ An empty answer usually means that the area was not found. Check the spelling in
 
 `area` returns both areas computed from relations and closed ways. To leave out the ways, filter for a tag that borders usually have, such as `[admin_level]`, or remove them with `(._; - way._;);`.
 
-Overpass QL is not made to search for an address or a place name in free text. A geocoder such as [Nominatim](https://nominatim.openstreetmap.org) does that and also gives the id of the relation.
+Overpass QL is not made to search for an address or a place name in free text. A geocoder does that, such as the [geocoding API of overpass.ch](https://overpass.ch/geocoding), which also gives the id of the relation.
 
 If you know the relation id, add 3600000000 to get its area id. Relation 1155956 represents the municipality of Vaduz.
 

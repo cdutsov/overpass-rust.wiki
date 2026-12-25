@@ -18,7 +18,6 @@
 | Multipolygon | A relation whose ways form a surface, with holes if needed |
 | Node | A point with coordinates |
 | Overpass QL | The language used to write queries for Overpass API. QL stands for query language |
-| Overpass Turbo | A website that runs queries and shows the answer on a map |
 | Query, script | Everything that is sent to the server at once |
 | Query statement | One statement that finds elements, such as `node[amenity=cafe];` |
 | Recursion | Going from elements to their members, or to what contains them |
